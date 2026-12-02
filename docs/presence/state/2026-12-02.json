@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "topic": "Low-resource NLP",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "huggingface/transformers: v5.25.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "date": "2026-12-01",
+      "note": "# Release v5.25.0 ## New Model additions ### Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo \u2026"
+    }
+  ],
+  "warnings": [
+    "arXiv: HTTPError"
+  ],
+  "mode": "source-linked",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/33"
+}
