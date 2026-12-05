@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "topic": "AI Research Review",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "huggingface/transformers: v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "date": "2026-12-04",
+      "note": "## New Model additions ### Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, `Qwen4ForCausalLM` handles text g\u2026"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/36"
+}
