@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "topic": "Agentic AI",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "langchain-ai/langgraph: cli==0.5.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+      "date": "2026-12-07",
+      "note": "Changes since cli==0.4.45 * release(cli): 0.5.0 (#10027) * chore(deps): bump the minor-and-patch group across 1 directory with 9 updates (#9988) * chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli (#10042) * chore(deps): bump mini\u2026"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/38"
+}
