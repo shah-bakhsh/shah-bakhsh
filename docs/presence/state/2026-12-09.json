@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09",
+  "topic": "Low-resource NLP",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "huggingface/transformers: v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "date": "2026-12-07",
+      "note": "# Release v5.27.0 ## New Model additions ### Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version\u2026"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/39"
+}
