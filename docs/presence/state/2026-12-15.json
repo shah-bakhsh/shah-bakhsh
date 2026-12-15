@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "topic": "Agentic AI",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "langchain-ai/langgraph: checkpointconformance==0.0.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "date": "2026-12-14",
+      "note": "Initial release"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/45"
+}
