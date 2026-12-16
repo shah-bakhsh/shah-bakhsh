@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-16",
+  "topic": "Low-resource NLP",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "huggingface/transformers: v5.27.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "date": "2026-12-11",
+      "note": "# Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec - Move Inkling 2's relati\u2026"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/46"
+}
