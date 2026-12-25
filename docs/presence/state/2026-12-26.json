@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-26",
+  "topic": "Open Source AI",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "vllm-project/vllm: v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "date": "2026-12-25",
+      "note": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #6\u2026"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/56"
+}
