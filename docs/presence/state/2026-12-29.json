@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "topic": "Agentic AI",
+  "sources": [
+    {
+      "type": "Official release",
+      "title": "langchain-ai/langgraph: 1.3.6",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+      "date": "2026-12-22",
+      "note": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): keep a thread's messages when its channel changes to or from Tran\u2026"
+    }
+  ],
+  "warnings": [],
+  "mode": "gemini-ai-assisted",
+  "discussion_url": "https://github.com/shah-bakhsh/shah-bakhsh/discussions/59"
+}
